@@ -1,0 +1,32 @@
+# Keep private things out of the public repo.
+
+# Android signing keys and their passwords (needed to publish the app; never share)
+*.jks
+*.keystore
+key.properties
+
+# Paths to this computer's Android SDK and Flutter install
+local.properties
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.p12
+google-services.json
+
+# Built apps and build output (large; share APKs through GitHub Releases instead)
+*.apk
+*.aab
+build/
+.dart_tool/
+
+# Editor, AI-tool and OS files with local paths or session data
+.idea/
+.vscode/
+.claude/
+.superpowers/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
